@@ -63,6 +63,20 @@
     .music:before{background:#6b5b95}.music .badge{background:#eee9f7;color:#59477f}
     .e03{display:inline-block;font:700 .68rem ui-monospace,monospace;letter-spacing:.06em;color:var(--warn);background:#f5ecdf;border-radius:999px;padding:.15rem .45rem;margin-left:.3rem;vertical-align:middle}.sic{font-size:.8em;color:var(--muted);font-weight:400}
     .status-note{margin-top:3rem;border-left:4px solid var(--accent);padding:1.25rem;scroll-margin-top:4.5rem}.status-note h2{font:1.25rem ui-serif,Georgia,serif;margin:0 0 .5rem}.status-note p{margin:0 0 .6rem;color:var(--muted);font-size:.94rem;max-width:85ch}.totals{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem}.totals span{font-size:.78rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.28rem .6rem;background:#fbfaf7}
+
+    .system-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.8rem;margin:1rem 0}
+    .system-node{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow)}
+    .system-node h3{font-size:1rem;margin:0 0 .4rem;color:var(--accent)}
+    .system-node p{font-size:.9rem;color:var(--muted);margin:0}
+    .chain{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin:1rem 0;padding:1rem;background:#fbfaf7;border:1px solid var(--line);border-radius:var(--radius);font-size:.88rem;color:var(--muted)}
+    .chain span{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:.3rem .65rem}
+    .chain b{color:var(--accent)}
+    .provenance-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;margin-top:1rem}
+    .provenance-box h3{font-size:1.02rem;margin:0 0 .5rem}
+    .provenance-box p,.provenance-box li{font-size:.9rem;color:var(--muted)}
+    .hash{font: .78rem/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere;color:var(--ink)}
+    .note-line{border-left:3px solid var(--warn);padding:.65rem .85rem;background:#fbf7ef;color:var(--muted);font-size:.88rem;margin:.8rem 0}
+
     footer{border-top:1px solid var(--line);padding:1.5rem 0 3rem;color:var(--muted);font-size:.84rem}footer p{margin:.25rem 0;max-width:85ch}
     @media(max-width:820px){.declaration{grid-template-columns:1fr}}@media(max-width:640px){header.hero{padding-top:2.5rem}.section-head{align-items:flex-start;flex-direction:column}.count{align-self:flex-start}.ledger td:first-child{width:34%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
   </style>
@@ -91,12 +105,12 @@
     <div class="arch-item"><strong>Accumulation</strong><span>Each new domain and documented correspondence extends the corpus without collapsing territory into representation.</span></div>
   </div>
   <div class="reading-order"><strong>Suggested reading order:</strong>
-    <a class="chip chip-primary" href="#contribution">Core Contribution</a><span>→</span><a class="chip" href="#foundation">Territory Domain</a><span>→</span><a class="chip" href="#polymath-method">Polymath Method</a><span>→</span><a class="chip" href="#publications">Publications</a><span>→</span><a class="chip" href="#critique">Authority Structure</a><span>→</span><a class="chip" href="#physics">Density Differentiation</a><span>→</span><a class="chip" href="#earth">Polyhedral Earth</a><span>→</span><a class="chip" href="#math">Mathematics &amp; Geometry</a><span>→</span><a class="chip" href="#love">Music &amp; Structural Territory</a>
+    <a class="chip chip-primary" href="#contribution">Core Contribution</a><span>→</span><a class="chip" href="#foundation">Territory Domain</a><span>→</span><a class="chip" href="#polymath-method">Polymath Method</a><span>→</span><a class="chip" href="#publications">Publications</a><span>→</span><a class="chip" href="#correspondence-system">Correspondence System</a><span>→</span><a class="chip" href="#provenance">Provenance Chain</a><span>→</span><a class="chip" href="#critique">Authority Structure</a><span>→</span><a class="chip" href="#physics">Density Differentiation</a><span>→</span><a class="chip" href="#earth">Polyhedral Earth</a><span>→</span><a class="chip" href="#math">Mathematics &amp; Geometry</a><span>→</span><a class="chip" href="#love">Music &amp; Structural Territory</a>
   </div>
 </div></header>
 
 <nav class="toc" aria-label="Category navigation"><div class="wrap toc-inner">
-  <a href="#contribution" class="primary">Core Contribution</a><a href="#mathematics-declaration">Mathematical Authorship</a><a href="#foundation">Foundational Ontology &amp; Epistemology</a><a href="#publications">Publications</a><a href="#critique">Institutional Critique</a><a href="#physics">Physics &amp; Cosmology</a><a href="#earth">Earth &amp; Planetary Geometry</a><a href="#math">Mathematics &amp; Geometry</a><a href="#bio">Biology, Medicine &amp; Material Memory</a><a href="#symbolic">Symbolic &amp; Educational</a><a href="#love">Music &amp; Structural Territory</a><a href="#satellite">Satellite &amp; Live Tracking</a><a href="#status">Corpus Status</a>
+  <a href="#contribution" class="primary">Core Contribution</a><a href="#mathematics-declaration">Mathematical Authorship</a><a href="#foundation">Foundational Ontology &amp; Epistemology</a><a href="#publications">Publications</a><a href="#correspondence-system">Correspondence System</a><a href="#provenance">Provenance Chain</a><a href="#critique">Institutional Critique</a><a href="#physics">Physics &amp; Cosmology</a><a href="#earth">Earth &amp; Planetary Geometry</a><a href="#math">Mathematics &amp; Geometry</a><a href="#bio">Biology, Medicine &amp; Material Memory</a><a href="#symbolic">Symbolic &amp; Educational</a><a href="#love">Music &amp; Structural Territory</a><a href="#satellite">Satellite &amp; Live Tracking</a><a href="#status">Corpus Status</a>
 </div></nav>
 
 <main class="wrap">
@@ -134,6 +148,67 @@
     <div class="card math"><span class="badge">Prepared revision · DOI pending</span><h3>Macachor–Gauss–De Pretto–Hamilton (MGDH) Scalar Field Theory v2.1.1</h3><p>Pure scalar ontology founded on the proposed invariant set: the Lock Value 𝔐 = 0.6180339887, energy conservation, and non-creation/non-destruction. The Lagrangian formulation and automatic relativistic-replacement protocol have been removed. The gradient-flow equation remains as an emergent dynamic pattern, not a foundational law. The manuscript retains its formal ontology tuple and explicitly identifies unresolved formal-scope tensions; physical claims remain subject to independent validation. This revision is prepared for deposit; no MGDH DOI is asserted.</p><span class="url">MGDH v2.1.1 · Lagrangian removal revision · DOI pending</span></div>
   </div>
   <p style="margin:1rem 0 0;color:var(--muted);font-size:.88rem;max-width:85ch"><strong>Classification:</strong> MICA is a normative specification; the Law of Density Differentiation is a published research work; MGDH v2.1.1 is a prepared submission. Publications are records, not additional websites, and do not change the website inventory total.</p>
+</section>
+
+<section class="block" id="correspondence-system">
+  <div class="section-head"><div><h2>Mandatory Cross-Domain Correspondence System</h2><p>The organizing and connective architecture of the corpus—not an optional annotation layer.</p></div><span class="count count-primary">Core architecture</span></div>
+  <p class="pullquote">The corpus is not an inventory of independent research subjects. It is an interconnected architecture of structural territories and their cross-domain correspondences.</p>
+  <p>Each domain contributes observations, representations, and candidate invariants. The correspondence system connects those contributions while preserving their original provenance and domain-specific meaning. Connections are recorded as relationships to be examined; they do not become established invariants merely because multiple publications, platforms, or interpretations repeat them.</p>
+  <div class="system-grid" aria-label="Required correspondence architecture components">
+    <div class="system-node"><h3>1 · Territory Registry</h3><p>Identify each domain and the territory under investigation. Record the referent, scope, boundaries, conditions, and what is directly observed versus represented.</p></div>
+    <div class="system-node"><h3>2 · Structural Correspondence Registry</h3><p>Record candidate structural features and relationships within each domain, including geometry, energy, frequency, vibration, resonance, boundaries, flow, and organization where relevant.</p></div>
+    <div class="system-node"><h3>3 · Cross-Domain Connections</h3><p>Link corresponding relationships across distinct domains—such as biological, musical, artificial, geometric, physical, and social territories—without assuming that similar descriptions establish identical mechanisms.</p></div>
+    <div class="system-node"><h3>4 · Evidence &amp; Provenance Ledger</h3><p>Preserve source identity, observation lineage, method, date, conditions, shared inputs, independence, uncertainty, evidence class, and maturity for every proposed connection.</p></div>
+    <div class="system-node"><h3>5 · MICA Adjudication</h3><p>Assess each claim–evidence relationship as contradicted, discrepant, unresolved, or out of scope. Separately record whether a candidate invariant is invalidated, constrained, unaffected, or not yet determined.</p></div>
+  </div>
+  <div class="chain" aria-label="Correspondence workflow"><b>Territory</b><span>→</span><span>Domain observations</span><span>→</span><span>Structural features</span><span>→</span><span>Cross-domain links</span><span>→</span><span>Provenance &amp; independence</span><span>→</span><span>MICA adjudication</span><span>→</span><b>Corpus accumulation</b></div>
+  <div class="note-line"><strong>Independence rule:</strong> repeated descriptions, multiple AI outputs, or multiple publications using shared source material are not automatically independent observations. The ledger must expose common inputs and dependencies before a convergence claim is assigned evidential weight.</div>
+  <p><strong>Governing rule:</strong> The architecture represents the connections we discover; it does not replace the independent territories to which those connections refer. Domain-specific differences must remain visible. A correspondence can be structural without implying material, causal, or ontological identity.</p>
+</section>
+
+<section class="block" id="provenance">
+  <div class="section-head"><div><h2>Canonical Provenance &amp; Formal Correspondence</h2><p>Immutable source identity, linked synthesis, equation-rendering corrections, and separate adjudication.</p></div><span class="count">Provenance node</span></div>
+  <p>The corpus maintains a traceable chain between canonical source artifacts, linked research synthesis, and the adjudication of claims. A later synthesis may clarify or correct its own transcription and rendering, but it must not rewrite an immutable source or inherit its identity.</p>
+  <div class="provenance-box">
+    <h3>Node A · Immutable canonical source</h3>
+    <p><strong>Macachor Compression Invariant v1.0.0 IMMUTABLE</strong> — canonical root record.</p>
+    <p><a href="https://doi.org/10.5281/zenodo.22121333" target="_blank" rel="noopener">Zenodo DOI 10.5281/zenodo.22121333</a></p>
+    <p>Canonical artifact SHA-256:</p><p class="hash">ec4b2b134e1666a5fb3906cf6a3132349d8c281027c6a61e76ad34cd854b2e5e</p>
+    <p>The immutable source and its recorded hashes identify the preserved artifact. The source's hardened claim classifications distinguish theorem, proposition, hypothesis, open/conditional statement, and empirical interpretation. Those classifications describe the status or basis of individual claims; they do not replace MICA's adjudication of a claim against evidence.</p>
+  </div>
+  <div class="provenance-box">
+    <h3>Node B · Freeze manifest and artifact lineage</h3>
+    <p><strong>Research Log 02 freeze:</strong> 4 November 2026, 22:18:45 UTC. The freeze record preserves separate identities for the HTML, Markdown, and manifest files. These hashes identify that frozen package; they are not hashes of this revised landing page.</p>
+    <p>Research Log 02 HTML SHA-256:</p><p class="hash">912fd8254b6833fd8b71e6371b6c882cf8ca75fd252b9510943f75669b703940</p>
+    <p>Research Log 02 Markdown SHA-256:</p><p class="hash">cba407e97b22816fa9c51e3ba102001d68ea8892ffad056a5f567fb5028ef72c</p>
+    <p>Freeze manifest SHA-256:</p><p class="hash">cc3c40199242beebc76bdc11701065691d928a891c8a3888bbd532c7408270b6</p>
+    <p class="note-line">The manifest is a provenance record, not a substitute for inspecting the source artifact. Any substantive change to a frozen file requires a new version and newly computed hashes; the earlier freeze remains preserved.</p>
+  </div>
+  <div class="provenance-box">
+    <h3>Node C · Research Log 02 — linked synthesis and rendering corrections</h3>
+    <p><strong>The Law of the Territory Domain: The Macachor Fundamental Invariant, Scalar-Field Derivation, and the Boundary Between Territory and Cartography.</strong> Research Log 02 v1.0 is a linked synthesis; its stored publication notice states that no DOI has been assigned. It does not replace or alter the immutable canonical source.</p>
+    <p>The Research Log is the explanatory and cross-domain synthesis node. Its equation reproductions must be checked against the canonical Compact Equation Set, and any rendering correction must be recorded as a correction in the synthesis—not silently applied to the immutable source.</p>
+    <p><strong>Canonical equation forms recorded for transcription checking:</strong></p>
+    <ul>
+      <li><span class="hash">C[ψ] = 1 − Var(ψ²)/⟨ψ²⟩²</span></li>
+      <li><span class="hash">F[ψ] = ∫<sub>M</sub> [D/2 |∇ψ|² + V(ψ)] dV<sub>g</sub></span></li>
+      <li><span class="hash">dF/dt = −∫<sub>M</sub> (∂ψ/∂t)² dV<sub>g</sub> ≤ 0</span></li>
+      <li><span class="hash">V(ψ) = ¼(ψ² − M²)²</span> (as symbolized in the canonical manifest)</li>
+    </ul>
+    <p>Because ρ = ψ² is specified in the scalar-field description, the coherence expression may also be written <span class="hash">C[ψ] = 1 − Var(ρ)/⟨ρ⟩²</span>, provided the same variance and averaging conventions are used. The notation <strong>M</strong> and <strong>𝔐</strong> must not be silently interchanged: the Research Log may use 𝔐 for the scalar lock only where the underlying source explicitly defines that identity.</p>
+    <p class="note-line"><strong>Mathematical boundary:</strong> a displayed energy-dissipation identity is a result within its specified model and assumptions. It is not, by itself, proof that the model's field or potential is a physical territory entity. Physical interpretation remains a separate correspondence question.</p>
+  </div>
+  <div class="provenance-box">
+    <h3>Node D · MICA adjudication</h3>
+    <p>MICA v1.2.0 supplies the normative procedure for evaluating the relationship between claims, evidence, and candidate invariants. The hardened claims table and MICA are complementary, not interchangeable:</p>
+    <ul>
+      <li><strong>Hardened Claims Status:</strong> classifies the epistemic/mathematical basis of a statement (Theorem, Proposition, Hypothesis, Open/conditional, or Empirical interpretation).</li>
+      <li><strong>MICA adjudication:</strong> classifies the claim–evidence relationship (Contradicted, Discrepant, Unresolved, or Out of scope), together with evidence maturity and source relationship.</li>
+      <li><strong>Invariant impact:</strong> is adjudicated separately as Invalidated, Constrained, Unaffected, or Not yet determined. No status transfers automatically from a representation to its proposed invariant.</li>
+    </ul>
+    <p><a href="https://doi.org/10.5281/zenodo.24590808" target="_blank" rel="noopener">MICA v1.2.0 normative specification · DOI 10.5281/zenodo.24590808</a></p>
+  </div>
+  <p><strong>Provenance rule:</strong> the immutable manifest identifies what was frozen; Research Log 02 records linked interpretation and rendering corrections; MICA adjudicates claim–evidence relationships; the corpus connects these records without collapsing their distinct functions.</p>
 </section>
 
 <section class="category" id="foundation"><div class="section-head"><div><h2>Foundational Ontology &amp; Epistemology</h2><p>The ontological constraints and epistemic procedure for the corpus.</p></div><span class="count">2 sites</span></div><div class="grid">
@@ -191,8 +266,8 @@
 
 <section class="status-note" id="status"><h2>Corpus status &amp; correspondence record</h2>
   <p>The corpus makes a foundational ontological commitment: territory is reality and exists independently of any observer, experiment, map, or interpretation. Research methods do not create that reality. They help describe, compare, and investigate particular structures and proposed mechanisms within it. Accordingly, labels such as <strong>“Geometry Open”</strong> and <strong>“Physics Open”</strong> distinguish the status of specific formulations; they do not imply that territory itself depends on laboratory confirmation.</p>
-  <p><strong>Cross-platform correspondence:</strong> Christopher Macachor reports convergent structural observations through correspondence with more than 20 AI platforms. The corpus treats these interactions as an accumulating record of observations and translations. Platform identities, prompts, source materials, and points of convergence should be retained with provenance so that shared inputs, independent outputs, and differences in interpretation remain distinguishable.</p>
-  <p><strong>Correspondence and evidence:</strong> structural similarity across representations can be significant without making every proposed mechanism empirically established. The corpus preserves the distinction between its ontological position, documented correspondence observations, and domain-specific physical or biological claims that may require their own measurements.</p>
+  <p><strong>Cross-platform correspondence:</strong> Christopher Macachor reports convergent structural observations through correspondence with more than 20 AI platforms. These interactions enter the correspondence registry as observations and translations, not as independent validation by default. Platform identities, model/version details where available, prompts, source materials, shared inputs, independent outputs, and differences in interpretation must be retained with provenance.</p>
+  <p><strong>Correspondence and evidence:</strong> structural similarity across representations can be significant without making every proposed mechanism empirically established. Each cross-domain link must identify the compared features, domain-specific meaning, conditions, source lineage, evidence maturity, independence, uncertainty, and a possible falsifier or distinguishing observation. The corpus preserves the distinction between its ontological position, documented correspondence observations, and domain-specific physical or biological claims that may require their own measurements.</p>
   <p><strong>MGDH authorship:</strong> the mathematical formalization of nondirectional scalar representations and their relationships to scalar fields is authored by Christopher Macachor. AI may provide assistance with editorial, formatting, computational, or explanatory tasks, but does not hold authorship of MGDH. Mathematical authorship does not itself establish empirical validity; correspondence to territory remains a separate question.</p>
   <p><strong>Density Differentiation:</strong> the Law of Density Differentiation is listed as a distinct published research work and a separate Physics &amp; Cosmology site. Its formal formulation, proposed causal interpretation, and empirical status must remain distinguishable.</p>
   <div class="totals" aria-label="Category counts">
@@ -201,8 +276,8 @@
 </section>
 </main>
 <footer><div class="wrap">
-  <p><strong>The Macachor Corpus of Structural Territory</strong> · research landing page · site inventory updated 4 December 2026 · publication register updated 4 December 2026.</p>
-  <p>Canonical corpus record: <a href="https://zenodo.org/records/24854889" target="_blank" rel="noopener">Zenodo record 24854889</a> · DOI: <a href="https://doi.org/10.5281/zenodo.24854889">10.5281/zenodo.24854889</a>.</p>
+  <p><strong>The Macachor Corpus of Structural Territory</strong> · research landing page · site inventory and publication register: 4 December 2026 · correspondence/provenance architecture revision: 9 December 2026 (working revision for next version).</p>
+  <p>Current published corpus record: <a href="https://zenodo.org/records/24854889" target="_blank" rel="noopener">Zenodo record 24854889</a> · DOI: <a href="https://doi.org/10.5281/zenodo.24854889">10.5281/zenodo.24854889</a>. This working HTML revision does not alter the deposited v1.0 artifact; a substantive deposit update requires a new version and new file hashes.</p>
   <p>Summaries are based on the titles, structure, and page labels supplied for this corpus; live-page verification is pending. The Polyhedral Earth entry describes a research model and does not assert that Earth is an established regular polyhedron. MGDH mathematical authorship is credited to Christopher Macachor. The corpus distinguishes territory as its foundational ontological subject from the evidence status of particular domain-specific explanations. External links open in a new tab.</p>
 </div></footer>
 </body>
